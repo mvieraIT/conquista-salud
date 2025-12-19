@@ -1,0 +1,32 @@
+{
+    "expo": {
+        "name": "Conquista Salud",
+        "slug": "conquista-salud",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "light",
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.conquistasalud.app",
+            "infoPlist": {
+                "NSLocationWhenInUseUsageDescription": "Necesitamos tu ubicación para mostrar y conquistar zonas cercanas.",
+                "NSLocationAlwaysAndWhenInUseUsageDescription": "Necesitamos tu ubicación para mostrar y conquistar zonas cercanas."
+            }
+        },
+        "android": {
+            "package": "com.conquistasalud.app",
+            "permissions": [
+                "ACCESS_FINE_LOCATION",
+                "ACCESS_COARSE_LOCATION"
+            ]
+        },
+        "plugins": [
+            [
+                "expo-location",
+                {
+                    "locationAlwaysAndWhenInUsePermission": "Necesitamos tu ubicación para mostrar y conquistar zonas cercanas."
+                }
+            ]
+        ]
+    }
+}
